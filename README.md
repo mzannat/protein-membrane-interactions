@@ -11,5 +11,3 @@ This repository contains visualization resources related to the investigation of
 |:---:|:---:|
 | ![Hexamer1](./Hexamer1.png) | ![Hexamer4](./Hexamer4.png) |
 | ![Hexamer System](./Hexamer_system.png) | ![Pentamer](./pentamer3.png) |
-
-![Simulation Screenshot](./Screenshot%20from%202026-04-24%2023-14-26%20%281%29.png)
